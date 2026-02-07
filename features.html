@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features - Cyber Sarthi</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicons and Web App Manifest -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0ea5a4">
+
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+  <link rel="stylesheet" href="css/emergency.css" />
+</head>
+<body>
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+
+  <!-- Background blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+    <!-- Navbar -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" style="text-decoration: none; color: inherit;">
+        <div class="logo-img-wrap">
+          <img src="images/logo.png" alt="Cyber Sarthi Logo" class="logo-img" />
+        </div>
+        <div class="brand-text">
+          <h3>Cyber Sarthi</h3>
+          <p>Your Digital Guide</p>
+        </div>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+        <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+        <a href="features.html" class="nav-link" data-page="features.html">Features</a>
+        <a href="quiz.html" class="nav-link" data-page="quiz.html">Quiz</a>
+        <a href="contacts.html" class="nav-link" data-page="contacts.html">Contact</a>
+        <a href="reviews.html" class="nav-link" data-page="reviews.html">News Feed</a>
+        <a href="dashboard.html" class="nav-link" data-page="dashboard.html">Dashboard</a>
+      </nav>
+
+      <div class="nav-actions" id="navActions">
+        <a href="signin.html" class="btn btn-outline small">Sign In</a>
+        <a href="signup.html" class="btn btn-primary small">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Features Page Content -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1>Security Tools</h1>
+          <p>Free, browser-based tools to help with basic security checks</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="features-grid">
+        <!-- Phishing Detector -->
+        <a href="features/phishing-detector.html" class="feature-card card-hover">
+          <div class="feature-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+          </div>
+          <h3>Phishing Detector</h3>
+          <p>Analyze URLs for common phishing indicators including suspicious domain patterns, misleading characters, and known malicious structures.</p>
+          <div class="feature-link">Open Tool →</div>
+        </a>
+
+        <!-- Password Generator -->
+        <a href="features/password-generator.html" class="feature-card card-hover">
+          <div class="feature-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
+            </svg>
+          </div>
+          <h3>Password Generator</h3>
+          <p>Create strong, random passwords with customizable length and character options. All generation happens locally in your browser.</p>
+          <div class="feature-link">Open Tool →</div>
+        </a>
+
+        <!-- Password Strength Checker -->
+        <a href="features/password-checker.html" class="feature-card card-hover">
+          <div class="feature-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+          </div>
+          <h3>Password Strength Checker</h3>
+          <p>Evaluate your password's strength based on length, character variety, and common patterns. Analysis is performed locally without sending your password anywhere.</p>
+          <div class="feature-link">Open Tool →</div>
+        </a>
+
+        <!-- Email Breach Checker -->
+        <a href="features/email-breach-checker.html" class="feature-card card-hover">
+          <div class="feature-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </div>
+          <h3>Email Breach Checker</h3>
+          <p>Educational breach-risk guidance without any external API (privacy-friendly).</p>
+          <div class="feature-link">Open Tool →</div>
+        </a>
+
+        <!-- Emergency Cyber SOS Mode -->
+        <a href="javascript:void(0)" class="feature-card card-hover" id="featureSOSCard">
+          <div class="feature-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3>Emergency Cyber SOS Mode</h3>
+          <p>Step-by-step guided recovery if your account is hacked or you clicked a phishing link. Same as the shield button on every page.</p>
+          <div class="feature-link">Open SOS Mode →</div>
+        </a>
+
+        <!-- Report a Cyber Incident -->
+        <a href="report-scams.html" class="feature-card card-hover">
+          <div class="feature-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+          </div>
+          <h3>Report a Cyber Incident</h3>
+          <p>Generate an official-style complaint report for Nepal Police Central Cyber Bureau. Download and submit in person or online.</p>
+          <div class="feature-link">Report Incident →</div>
+        </a>
+
+        <!-- AI Guidance -->
+        <a href="javascript:void(0)" class="feature-card card-hover" id="featureAIGuidanceCard">
+          <div class="feature-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+          </div>
+          <h3>AI Guidance</h3>
+          <p>Get instant answers and guidance on cybersecurity, scams, and safe practices from our AI assistant. Open the chat bubble on any page.</p>
+          <div class="feature-link">Open AI Chat →</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+    
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section footer-brand-section">
+          <div class="footer-logo-text">
+            <div class="footer-logo-img">
+              <img src="images/logo.png" alt="Cyber Sarthi Logo" />
+            </div>
+            <h4>Cyber Sarthi</h4>
+          </div>
+          <p style="color: var(--text-light); font-size: 0.9375rem; line-height: 1.6; margin-top: 12px;">
+            
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Tools</h4>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            <li style="margin-bottom: 0.5rem;"><a href="features/phishing-detector.html" style="text-decoration: none; color: #9ca3af;">Phishing Detector</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="features/password-generator.html" style="text-decoration: none; color: #9ca3af;">Password Generator</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="features/password-checker.html" style="text-decoration: none; color: #9ca3af;">Password Checker</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="features/email-breach-checker.html" style="text-decoration: none; color: #9ca3af;">Email Breach Checker</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Pages</h4>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            
+            <li style="margin-bottom: 0.5rem;"><a href="features.html" style="text-decoration: none; color: #9ca3af;">Features</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="report-scams.html" style="text-decoration: none; color: #9ca3af;">Report Incident</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="reviews.html" style="text-decoration: none; color: #9ca3af;">News Feed</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="quiz.html" style="text-decoration: none; color: #9ca3af;">Quiz</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="dashboard.html" style="text-decoration: none; color: #9ca3af;">Dashboard</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            <li style="margin-bottom: 0.5rem;"><a href="contacts.html" style="text-decoration: none; color: #9ca3af;">Get in Touch</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom" style="text-align: center; padding-top: 2rem; margin-top: 2rem; border-top: 1px solid #374151;">
+        <p style="margin: 0; color: #9ca3af;">&copy; 2026 Cyber Sarthi. An educational platform for digital safety awareness.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Emergency Cyber SOS - Floating button (above chatbot) -->
+  <button type="button" class="sos-floating-btn" id="sosFloatingBtn" aria-label="Emergency Cyber SOS">
+    <svg class="sos-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+    </svg>
+  </button>
+
+  <!-- Emergency Cyber SOS - Full-screen modal -->
+  <div class="emergency-overlay" id="emergencyOverlay" role="dialog" aria-modal="true" aria-labelledby="emergencyTitle">
+    <div class="emergency-modal">
+      <div class="emergency-header">
+        <h2 id="emergencyTitle">Emergency Cyber SOS Mode</h2>
+        <p class="emergency-subtitle">Don't panic. Follow the steps one-by-one to secure your accounts.</p>
+        <button type="button" class="emergency-close" id="emergencyClose" aria-label="Close">&#215;</button>
+      </div>
+      <div class="emergency-progress-wrap">
+        <div class="emergency-progress-top">
+          <span class="emergency-progress-text" id="emergencyProgressText">Step 1 of 7</span>
+          <span class="emergency-completion-pct" id="emergencyCompletionPct">0% complete</span>
+        </div>
+        <div class="emergency-progress-bar">
+          <div class="emergency-progress-fill" id="emergencyProgressFill"></div>
+        </div>
+      </div>
+      <div class="emergency-body emergency-two-col">
+        <aside class="emergency-checklist-col" id="emergencyChecklistCol">
+          <div class="emergency-step-list" id="emergencyStepList"></div>
+          <div class="emergency-quick-actions-wrap">
+            <button type="button" class="emergency-quick-actions-toggle" id="emergencyQuickActionsToggle" aria-expanded="false">Emergency Quick Actions</button>
+            <div class="emergency-quick-actions" id="emergencyQuickActions">
+              <a href="#" data-action="lock-sessions">Lock All Sessions</a>
+              <a href="#" data-action="google-devices">Check Google account devices</a>
+              <a href="#" data-action="enable-2fa">Enable 2FA everywhere</a>
+              <a href="#" data-action="scan-malware">Scan device for malware</a>
+              <a href="#" data-action="password-reset">Password reset checklist</a>
+              <a href="#" data-action="secure-email">Secure your email first</a>
+            </div>
+          </div>
+        </aside>
+        <div class="emergency-main-col" id="emergencyMainCol">
+          <div class="emergency-main-content" id="emergencyMainContent">
+            <div class="emergency-panel emergency-panel-type" id="emergencyPanelType">
+              <h3 class="emergency-step-title">Select your emergency type</h3>
+              <div class="emergency-type-grid" id="emergencyTypeGrid">
+                <div class="emergency-type-card" data-type="facebook" tabindex="0"><div class="type-icon">📘</div><div class="type-label">Facebook hacked</div></div>
+                <div class="emergency-type-card" data-type="instagram" tabindex="0"><div class="type-icon">📷</div><div class="type-label">Instagram hacked</div></div>
+                <div class="emergency-type-card" data-type="gmail" tabindex="0"><div class="type-icon">📧</div><div class="type-label">Gmail / Email hacked</div></div>
+                <div class="emergency-type-card" data-type="banking" tabindex="0"><div class="type-icon">🏦</div><div class="type-label">Banking fraud / Card / Mobile banking / Wallet</div></div>
+                <div class="emergency-type-card" data-type="phishing" tabindex="0"><div class="type-icon">🔗</div><div class="type-label">Phishing link clicked</div></div>
+                <div class="emergency-type-card" data-type="phone" tabindex="0"><div class="type-icon">📲</div><div class="type-label">Phone stolen / lost</div></div>
+                <div class="emergency-type-card" data-type="impersonation" tabindex="0"><div class="type-icon">👤</div><div class="type-label">Fake account / Impersonation</div></div>
+                <div class="emergency-type-card" data-type="other" tabindex="0"><div class="type-icon">❓</div><div class="type-label">Other / Custom</div></div>
+              </div>
+            </div>
+            <div class="emergency-panel emergency-panel-step" id="emergencyPanelStep" style="display: none;">
+              <h3 class="emergency-item-title" id="emergencyItemTitle"></h3>
+              <p class="emergency-item-instruction" id="emergencyItemInstruction"></p>
+              <div class="emergency-item-meta">
+                <span class="emergency-item-time" id="emergencyItemTime"></span>
+                <button type="button" class="emergency-need-help" id="emergencyNeedHelp" aria-expanded="false">Need help?</button>
+              </div>
+              <div class="emergency-item-help" id="emergencyItemHelp"></div>
+              <div class="emergency-item-warning" id="emergencyItemWarning"></div>
+              <div class="emergency-demo-wrap" id="emergencyDemoWrap">
+                <div class="emergency-demo-header">
+                  <span>Watch the demo</span>
+                  <div class="emergency-demo-controls">
+                    <button type="button" id="emergencyDemoPlay" title="Play">Play</button>
+                    <button type="button" id="emergencyDemoPause" title="Pause">Pause</button>
+                    <button type="button" id="emergencyDemoReplay" title="Replay">Replay</button>
+                    <span class="emergency-demo-speed">
+                      <button type="button" data-speed="1" class="active">1x</button>
+                      <button type="button" data-speed="1.25">1.25x</button>
+                      <button type="button" data-speed="1.5">1.5x</button>
+                    </span>
+                  </div>
+                </div>
+                <div class="emergency-demo-body" id="emergencyDemoBody"></div>
+                <div class="demo-step-label" id="emergencyDemoStepLabel"></div>
+              </div>
+              <div class="emergency-step-actions">
+                <button type="button" class="btn btn-outline" id="emergencySkipDone">I did this already</button>
+                <button type="button" class="btn btn-primary" id="emergencyMarkDone">Mark as Completed</button>
+              </div>
+            </div>
+            <div class="emergency-panel emergency-panel-evidence" id="emergencyPanelEvidence" style="display: none;">
+              <h3 class="emergency-step-title">Evidence collection</h3>
+              <p class="emergency-note">Save these for your report and police complaint. Optional but helpful.</p>
+              <ul class="emergency-checklist" id="emergencyEvidenceList"></ul>
+              <div class="emergency-evidence-actions">
+                <button type="button" class="btn btn-primary" id="emergencyEvidenceCopy">Copy evidence checklist</button>
+                <label class="btn btn-outline emergency-upload-label"><input type="file" id="emergencyEvidenceUpload" accept="image/*,.pdf" multiple hidden> Upload evidence (optional)</label>
+              </div>
+            </div>
+            <div class="emergency-panel emergency-panel-contact" id="emergencyPanelContact" style="display: none;">
+              <h3 class="emergency-step-title">Contact &amp; response</h3>
+              <ul class="emergency-contact-list">
+                <li><strong>Bank fraud:</strong> Call your bank helpline immediately. Freeze card/account. Save transaction reference.</li>
+                <li><strong>Social media hacked:</strong> Facebook: facebook.com/hacked, Instagram: Help &gt; Report.</li>
+                <li><strong>Email hacked:</strong> Google: accounts.google.com/signin/recovery.</li>
+                <li><strong>Cyber crime (Nepal):</strong> Contact <strong>Nepal Police Cyber Bureau</strong> (Kathmandu) or your nearest police station. For emergencies call <strong>100</strong>.</li>
+              </ul>
+              <p class="emergency-note">Bank script: \"I suspect unauthorized transactions. Please freeze my card/account. My reference/transaction ID is [X].\"</p>
+            </div>
+            <div class="emergency-panel emergency-panel-report" id="emergencyPanelReport" style="display: none;">
+              <h3 class="emergency-step-title">Prepare report (Nepal Police / Cyber Bureau)</h3>
+              <form class="emergency-report-form" id="emergencyReportForm">
+                <div class="form-row">
+                  <div class="form-group"><label for="reportFullName">Full Name *</label><input type="text" id="reportFullName" placeholder="Your full name" required></div>
+                  <div class="form-group"><label for="reportPhone">Phone *</label><input type="tel" id="reportPhone" placeholder="Phone number"></div>
+                </div>
+                <div class="form-group"><label for="reportEmail">Email *</label><input type="email" id="reportEmail" placeholder="your@email.com"></div>
+                <div class="form-group"><label for="reportAddress">Address (optional)</label><input type="text" id="reportAddress" placeholder="Address"></div>
+                <div class="form-group"><label for="reportPlatform">Platform affected</label><input type="text" id="reportPlatform" placeholder="Facebook, Gmail, Bank name..."></div>
+                <div class="form-row">
+                  <div class="form-group"><label for="reportIncidentDate">Incident date</label><input type="date" id="reportIncidentDate"></div>
+                  <div class="form-group"><label for="reportIncidentTime">Incident time (approx.)</label><input type="time" id="reportIncidentTime"></div>
+                </div>
+                <div class="form-group"><label for="reportFraudAmount">Money lost (optional)</label><input type="text" id="reportFraudAmount" placeholder="Amount in NPR"></div>
+                <div class="form-group"><label for="reportScamLink">Scam link / URL</label><input type="url" id="reportScamLink" placeholder="https://..."></div>
+                <div class="form-group"><label for="reportScamPhone">Scam phone number</label><input type="tel" id="reportScamPhone" placeholder="Number used by scammer"></div>
+                <div class="form-group"><label for="reportDescription">Short description *</label><textarea id="reportDescription" placeholder="Describe what happened..."></textarea></div>
+                <div class="form-group">
+                  <label>Evidence available</label>
+                  <label class="checkbox-label"><input type="checkbox" id="reportEvidenceScreenshots"> Screenshots</label>
+                  <label class="checkbox-label"><input type="checkbox" id="reportEvidenceStatement"> Bank/transaction statement</label>
+                  <label class="checkbox-label"><input type="checkbox" id="reportEvidenceLinks"> Scam links saved</label>
+                </div>
+              </form>
+              <button type="button" class="btn btn-primary" id="emergencyReportGenerate">Generate report</button>
+              <div class="emergency-report-output" id="emergencyReportOutput"></div>
+              <div class="emergency-report-actions">
+                <button type="button" class="btn btn-copy" id="emergencyReportCopy">Copy</button>
+                <button type="button" class="btn btn-download" id="emergencyReportDownload">Download as .txt</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="emergency-footer">
+        <button type="button" class="btn btn-outline" id="emergencyBtnBack">Back</button>
+        <div class="emergency-footer-right">
+          <button type="button" class="btn btn-primary" id="emergencyBtnNext">Next</button>
+          <button type="button" class="btn btn-primary" id="emergencyBtnFinish" style="display: none;">Finish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/auth-state.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/navbar-scroll.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/emergency.js"></script>
+  <script src="js/report-generator.js"></script>
+  <script>
+    document.getElementById('featureSOSCard')?.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('sosFloatingBtn')?.click();
+    });
+    document.getElementById('featureAIGuidanceCard')?.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.querySelector('.cs-chat-launcher')?.click();
+    });
+  </script>
+</body>
+</html>

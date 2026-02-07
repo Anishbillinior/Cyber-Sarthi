@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings - Cyber Sarthi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/emergency.css" />
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <meta name="theme-color" content="#0ea5a4">
+  <style>
+    .settings-container {
+      max-width: 900px;
+      margin: 6rem auto 3rem;
+      padding: 0 1rem;
+    }
+
+    .settings-header {
+      margin-bottom: 2rem;
+    }
+
+    .settings-header h1 {
+      font-size: 2rem;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+    }
+
+    .settings-header p {
+      color: var(--text-secondary);
+    }
+
+    .settings-card {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--border);
+    }
+
+    .settings-card h2 {
+      font-size: 1.25rem;
+      color: var(--text);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .settings-card h2 svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--teal);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 640px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(14, 165, 164, 0.1);
+    }
+
+    .form-group input:read-only {
+      background: var(--bg-secondary);
+      cursor: not-allowed;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .success-message,
+    .error-message {
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      display: none;
+    }
+
+    .success-message.visible,
+    .error-message.visible {
+      display: block;
+    }
+
+    .success-message {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: #10b981;
+    }
+
+    .error-message {
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      color: #ef4444;
+    }
+
+    .account-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .stat-item {
+      padding: 1rem;
+      background: var(--bg);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .stat-item label {
+      display: block;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.25rem;
+    }
+
+    .stat-item .value {
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" style="text-decoration: none; color: inherit;">
+        <div class="logo-img-wrap">
+          <img src="images/logo.png" alt="Cyber Sarthi Logo" class="logo-img" />
+        </div>
+        <div class="brand-text">
+          <h3>Cyber Sarthi</h3>
+          <p>Your Digital Guide</p>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+        <a href="features.html" class="nav-link" data-page="features.html">Features</a>
+        <a href="quiz.html" class="nav-link" data-page="quiz.html">Quiz</a>
+        <a href="contacts.html" class="nav-link" data-page="contacts.html">Contact</a>
+        <a href="reviews.html" class="nav-link" data-page="reviews.html">News Feed</a>
+        <a href="dashboard.html" class="nav-link" data-page="dashboard.html">Dashboard</a>
+      </nav>
+      <div class="nav-actions">
+        <!-- Will be populated by auth-state.js -->
+      </div>
+    </div>
+  </header>
+
+  <main class="settings-container">
+    <div class="settings-header">
+      <h1>Settings</h1>
+      <p>Manage your account and preferences</p>
+    </div>
+
+    <!-- Profile Settings -->
+    <div class="settings-card">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+          <circle cx="12" cy="7" r="4"></circle>
+        </svg>
+        Profile Information
+      </h2>
+
+      <div id="profileMessage" class="success-message"></div>
+      <div id="profileError" class="error-message"></div>
+
+      <form id="profileForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="profileName">Full Name</label>
+            <input type="text" id="profileName" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="profileEmail">Email</label>
+            <input type="email" id="profileEmail" name="email" readonly />
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <button type="submit" class="btn btn-primary">Save Changes</button>
+          <button type="button" class="btn btn-outline" id="cancelProfileBtn">Cancel</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Change Password -->
+    <div class="settings-card">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+        </svg>
+        Change Password
+      </h2>
+
+      <div id="passwordMessage" class="success-message"></div>
+      <div id="passwordError" class="error-message"></div>
+
+      <form id="passwordForm">
+        <div class="form-group">
+          <label for="currentPassword">Current Password</label>
+          <input type="password" id="currentPassword" name="currentPassword" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="newPassword">New Password</label>
+            <input type="password" id="newPassword" name="newPassword" required />
+          </div>
+          <div class="form-group">
+            <label for="confirmNewPassword">Confirm New Password</label>
+            <input type="password" id="confirmNewPassword" name="confirmNewPassword" required />
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <button type="submit" class="btn btn-primary">Update Password</button>
+          <button type="button" class="btn btn-outline" id="cancelPasswordBtn">Cancel</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Account Information -->
+    <div class="settings-card">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="16" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12.01" y2="8"></line>
+        </svg>
+        Account Information
+      </h2>
+
+      <div class="account-stats">
+        <div class="stat-item">
+          <label>Account Created</label>
+          <div class="value" id="accountCreated">-</div>
+        </div>
+        <div class="stat-item">
+          <label>Last Login</label>
+          <div class="value" id="lastLogin">Recently</div>
+        </div>
+        <div class="stat-item">
+          <label>Account Status</label>
+          <div class="value" style="color: var(--teal);">Active</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Danger Zone -->
+    <div class="settings-card" style="border-color: rgba(239, 68, 68, 0.3);">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+          <line x1="12" y1="9" x2="12" y2="13"></line>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+        Danger Zone
+      </h2>
+
+      <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+        Once you delete your account, there is no going back. Please be certain.
+      </p>
+
+      <button type="button" class="btn btn-outline" id="deleteAccountBtn"
+        style="color: #ef4444; border-color: #ef4444;">
+        Delete Account
+      </button>
+    </div>
+  </main>
+
+  <script src="js/utils.js"></script>
+  <script src="js/auth-state.js"></script>
+  <script src="js/emergency.js"></script>
+  <script src="js/report-generator.js"></script>
+  <script>
+    // Settings Page Logic
+    (function () {
+      const API_BASE = 'http://localhost:3001/api';
+      const TOKEN_KEY = 'cyber_sarthi_token';
+      const USER_KEY = 'cyber_sarthi_user';
+
+      function getToken() {
+        return localStorage.getItem(TOKEN_KEY);
+      }
+
+      function getUser() {
+        try {
+          return JSON.parse(localStorage.getItem(USER_KEY) || 'null');
+        } catch {
+          return null;
+        }
+      }
+
+      function updateUser(userData) {
+        localStorage.setItem(USER_KEY, JSON.stringify(userData));
+      }
+
+      function showMessage(elementId, message) {
+        const el = document.getElementById(elementId);
+        if (el) {
+          el.textContent = message;
+          el.classList.add('visible');
+          setTimeout(() => el.classList.remove('visible'), 5000);
+        }
+      }
+
+      function hideMessage(elementId) {
+        const el = document.getElementById(elementId);
+        if (el) {
+          el.classList.remove('visible');
+          el.textContent = '';
+        }
+      }
+
+      function loadProfileData() {
+        const user = getUser();
+        if (!user) {
+          window.location.href = 'signin.html';
+          return;
+        }
+
+        // Initial load from local storage
+        document.getElementById('profileName').value = user.name || '';
+        document.getElementById('profileEmail').value = user.email || '';
+
+        const createdDate = new Date().toLocaleDateString();
+        document.getElementById('accountCreated').textContent = createdDate;
+
+        // Fetch fresh data from backend
+        const token = getToken();
+        if (token) {
+          fetch(`${API_BASE}/user/profile`, {
+            headers: { 'Authorization': 'Bearer ' + token }
+          })
+            .then(res => res.json())
+            .then(data => {
+              if (data.success && data.user) {
+                updateUser(data.user); // Update local storage
+                document.getElementById('profileName').value = data.user.name || '';
+                document.getElementById('profileEmail').value = data.user.email || '';
+              }
+            })
+            .catch(err => console.log('Background profile refresh failed', err));
+        }
+      }
+
+      // Profile Form
+      document.getElementById('profileForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        hideMessage('profileMessage');
+        hideMessage('profileError');
+
+        const name = document.getElementById('profileName').value.trim();
+        if (!name) {
+          showMessage('profileError', 'Name is required');
+          return;
+        }
+
+        const user = getUser();
+        const token = getToken();
+
+        if (!token) {
+          showMessage('profileError', 'Please sign in again');
+          return;
+        }
+
+        try {
+          const res = await fetch(`${API_BASE}/user/profile`, {
+            method: 'PUT',
+            headers: {
+              'Content-Type': 'application/json',
+              'Authorization': 'Bearer ' + token
+            },
+            body: JSON.stringify({ name })
+          });
+
+          const data = await res.json();
+
+          if (data.success) {
+            updateUser({ ...user, name });
+            showMessage('profileMessage', 'Profile updated successfully!');
+            // Update navbar to reflect new name
+            if (window.CyberSarthiAuth) {
+              window.CyberSarthiAuth.updateNavbar(getUser(), false);
+            }
+          } else {
+            showMessage('profileError', data.error || 'Failed to update profile');
+          }
+        } catch (err) {
+          console.error('Profile update error:', err);
+          // Fallback: update localStorage even if backend is offline
+          updateUser({ ...user, name });
+          showMessage('profileMessage', 'Profile updated locally (backend offline)');
+          if (window.CyberSarthiAuth) {
+            window.CyberSarthiAuth.updateNavbar(getUser(), false);
+          }
+        }
+      });
+
+      document.getElementById('cancelProfileBtn').addEventListener('click', () => {
+        loadProfileData();
+        hideMessage('profileMessage');
+        hideMessage('profileError');
+      });
+
+      // Password Form
+      document.getElementById('passwordForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        hideMessage('passwordMessage');
+        hideMessage('passwordError');
+
+        const currentPassword = document.getElementById('currentPassword').value;
+        const newPassword = document.getElementById('newPassword').value;
+        const confirmNewPassword = document.getElementById('confirmNewPassword').value;
+
+        if (newPassword.length < 12) {
+          showMessage('passwordError', 'New password must be at least 12 characters');
+          return;
+        }
+
+        if (!/[a-z]/.test(newPassword) || !/[A-Z]/.test(newPassword) ||
+          !/[0-9]/.test(newPassword) || !/[^a-zA-Z0-9]/.test(newPassword)) {
+          showMessage('passwordError', 'Password must contain uppercase, lowercase, number, and special character');
+          return;
+        }
+
+        if (newPassword !== confirmNewPassword) {
+          showMessage('passwordError', 'New passwords do not match');
+          return;
+        }
+
+        const token = getToken();
+        if (!token) {
+          showMessage('passwordError', 'Please sign in again');
+          return;
+        }
+
+        try {
+          const res = await fetch(`${API_BASE}/auth/change-password`, {
+            method: 'PUT',
+            headers: {
+              'Content-Type': 'application/json',
+              'Authorization': 'Bearer ' + token
+            },
+            body: JSON.stringify({ currentPassword, newPassword })
+          });
+
+          const data = await res.json();
+
+          if (data.success) {
+            showMessage('passwordMessage', 'Password changed successfully!');
+            document.getElementById('passwordForm').reset();
+          } else {
+            showMessage('passwordError', data.error || 'Failed to change password');
+          }
+        } catch (err) {
+          console.error('Password change error:', err);
+          showMessage('passwordError', 'Unable to connect to server. Please try again later.');
+        }
+      });
+
+      document.getElementById('cancelPasswordBtn').addEventListener('click', () => {
+        document.getElementById('passwordForm').reset();
+        hideMessage('passwordMessage');
+        hideMessage('passwordError');
+      });
+
+      // Delete Account
+      document.getElementById('deleteAccountBtn').addEventListener('click', () => {
+        const confirmed = confirm(
+          'Are you absolutely sure you want to delete your account? This action cannot be undone.'
+        );
+        if (confirmed) {
+          const doubleConfirm = prompt(
+            'Type "DELETE" to confirm account deletion:'
+          );
+          if (doubleConfirm === 'DELETE') {
+            alert('Account deletion is not yet implemented. Please contact support.');
+          }
+        }
+      });
+
+      // Load profile data on page load
+      loadProfileData();
+    })();
+  </script>
+</body>
+
+</html>

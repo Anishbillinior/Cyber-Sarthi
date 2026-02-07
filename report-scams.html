@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Report a Cyber Incident - Cyber Sarthi</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicons and Web App Manifest -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0ea5a4">
+
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+  <link rel="stylesheet" href="css/emergency.css" />
+</head>
+
+<body>
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+
+  <!-- Background blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" style="text-decoration: none; color: inherit;">
+        <div class="logo-img-wrap">
+          <img src="images/logo.png" alt="Cyber Sarthi Logo" class="logo-img" />
+        </div>
+        <div class="brand-text">
+          <h3>Cyber Sarthi</h3>
+          <p>Your Digital Guide</p>
+        </div>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+        <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+        <a href="features.html" class="nav-link" data-page="features.html">Features</a>
+        <a href="quiz.html" class="nav-link" data-page="quiz.html">Quiz</a>
+        <a href="contacts.html" class="nav-link" data-page="contacts.html">Contact</a>
+        <a href="reviews.html" class="nav-link" data-page="reviews.html">News Feed</a>
+        <a href="dashboard.html" class="nav-link" data-page="dashboard.html">Dashboard</a>
+      </nav>
+
+      <div class="nav-actions" id="navActions">
+        <a href="signin.html" class="btn btn-outline small">Sign In</a>
+        <a href="signup.html" class="btn btn-primary small">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Report a Cyber Incident Page Content -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1>Report a Cyber Incident</h1>
+          <p>Generate an official-style complaint report for Nepal Police Central Cyber Bureau</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- One-Tap Incident Reporting Button -->
+      <div style="text-align: center; margin-bottom: 3rem;">
+        <button id="reportIncidentBtn" class="btn btn-primary" style="font-size: 1.125rem; padding: 16px 32px;">
+          🚨 Report a Cyber Incident
+        </button>
+        <p style="margin-top: 1rem; color: var(--text-light);">One-tap incident reporting with AI-generated complaint
+          report</p>
+      </div>
+
+      <!-- Back Button & Header -->
+      <div style="margin-bottom: 2rem;">
+        <a href="features.html" class="btn btn-outline small"
+          style="display: inline-flex; align-items: center; gap: 0.5rem; border: none; padding-left: 0; color: var(--text-secondary);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+          </svg>
+          Back to Features
+        </a>
+      </div>
+
+      <div class="report-layout">
+        <!-- Left Column: Info -->
+        <div class="report-info">
+          <!-- Swapped Content: What to Report is now primary, How Reporting Works removed -->
+          <div class="info-card card-hover">
+            <h3>What to Report</h3>
+            <div class="report-types">
+              <div class="report-type">
+                <span class="type-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <span>Phishing Emails</span>
+              </div>
+              <div class="report-type">
+                <span class="type-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                  </svg>
+                </span>
+                <span>Suspicious Calls</span>
+              </div>
+              <div class="report-type">
+                <span class="type-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                    <line x1="1" y1="10" x2="23" y2="10"></line>
+                  </svg>
+                </span>
+                <span>Payment Fraud</span>
+              </div>
+              <div class="report-type">
+                <span class="type-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                  </svg>
+                </span>
+                <span>Malicious Links</span>
+              </div>
+              <div class="report-type">
+                <span class="type-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                  </svg>
+                </span>
+                <span>Fake Messages</span>
+              </div>
+              <div class="report-type">
+                <span class="type-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <span>Identity Theft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Submit to Cyber Bureau -->
+        <div class="report-chatbot">
+          <div class="info-card card-hover">
+            <h3>Submit to Nepal Police Central Cyber Bureau</h3>
+            <p>After you generate your report using the button above:</p>
+            <ol style="margin: 1rem 0; padding-left: 1.5rem;">
+              <li><strong>Download</strong> the report (button in the modal after generation).</li>
+              <li><strong>Online:</strong> Go to <a href="https://cyberbureau.nepalpolice.gov.np" target="_blank"
+                  rel="noopener">cyberbureau.nepalpolice.gov.np</a> and submit as per their instructions.</li>
+              <li><strong>In person:</strong> Visit Nepal Police, Central Cyber Bureau, Bhotahity, Kathmandu with a
+                printed copy and ID proof.</li>
+              <li><strong>Email:</strong> Send to <a href="mailto:cyberbureau@nepalpolice.gov.np"
+                  style="color: var(--teal);">cyberbureau@nepalpolice.gov.np</a>.</li>
+              <li><strong>Emergency:</strong> Call <strong>100</strong>.</li>
+            </ol>
+            <p style="margin-top: 1rem;">The generated report follows the official &quot;for other case&quot; format
+              required by the Central Cyber Bureau.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section footer-brand-section">
+          <div class="footer-logo-text">
+            <div class="footer-logo-img">
+              <img src="images/logo.png" alt="Cyber Sarthi Logo" />
+            </div>
+            <h4>Cyber Sarthi</h4>
+          </div>
+          <p style="color: var(--text-light); font-size: 0.9375rem; line-height: 1.6; margin-top: 12px;">
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Tools</h4>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            <li style="margin-bottom: 0.5rem;"><a href="features/phishing-detector.html"
+                style="text-decoration: none; color: #9ca3af;">Phishing Detector</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="features/password-generator.html"
+                style="text-decoration: none; color: #9ca3af;">Password Generator</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="features/password-checker.html"
+                style="text-decoration: none; color: #9ca3af;">Password Checker</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="features/email-breach-checker.html"
+                style="text-decoration: none; color: #9ca3af;">Email Breach Checker</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Pages</h4>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+
+            <li style="margin-bottom: 0.5rem;"><a href="features.html"
+                style="text-decoration: none; color: #9ca3af;">Features</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="report-scams.html"
+                style="text-decoration: none; color: #9ca3af;">Report Incident</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="reviews.html"
+                style="text-decoration: none; color: #9ca3af;">News Feed</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="quiz.html"
+                style="text-decoration: none; color: #9ca3af;">Quiz</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="dashboard.html"
+                style="text-decoration: none; color: #9ca3af;">Dashboard</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            <li style="margin-bottom: 0.5rem;"><a href="contacts.html"
+                style="text-decoration: none; color: #9ca3af;">Get in Touch</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom"
+        style="text-align: center; padding-top: 2rem; margin-top: 2rem; border-top: 1px solid #374151;">
+        <p style="margin: 0; color: #9ca3af;">&copy; 2026 Cyber Sarthi. An educational platform for digital safety
+          awareness.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- One-Tap Incident Reporting Modal -->
+  <div id="incidentReportingModal" class="incident-modal" style="display: none;">
+    <div class="incident-modal-content">
+      <div class="incident-modal-header">
+        <h2>Report a Cyber Incident</h2>
+        <button id="incidentModalClose" class="incident-modal-close">&times;</button>
+      </div>
+
+      <div class="incident-progress">
+        <div class="incident-progress-bar">
+          <div id="incidentProgressBar" class="incident-progress-fill" style="width: 20%;"></div>
+        </div>
+        <p id="incidentStepIndicator">Step 1 of 6</p>
+      </div>
+
+      <!-- Step 1: Personal Information -->
+      <div class="incident-step-panel" style="display: block;">
+        <h3>Your Contact Information</h3>
+        <p style="font-size: 0.875rem; color: var(--text-light); margin-bottom: 1rem;">Required for the official report.
+        </p>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Full Name *</label>
+          <input type="text" id="incidentName" placeholder="Your full name" class="form-input"
+            style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border-light); background: var(--bg-card);" />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Phone Number *</label>
+          <input type="tel" id="incidentPhone" placeholder="Your phone number" class="form-input"
+            style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border-light); background: var(--bg-card);" />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Email Address *</label>
+          <input type="email" id="incidentEmail" placeholder="Your email address" class="form-input"
+            style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border-light); background: var(--bg-card);" />
+        </div>
+
+        <div class="form-group">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Address (Optional)</label>
+          <input type="text" id="incidentAddress" placeholder="Your location/address" class="form-input"
+            style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border-light); background: var(--bg-card);" />
+        </div>
+      </div>
+
+      <!-- Step 2: Incident Type -->
+      <div class="incident-step-panel" style="display: none;">
+        <h3>What type of incident occurred?</h3>
+        <div class="incident-type-grid">
+          <div class="incident-type-card" data-type="phishing">🔗 Phishing</div>
+          <div class="incident-type-card" data-type="hacking">💻 Account Hacking</div>
+          <div class="incident-type-card" data-type="fraud">💰 Financial Fraud</div>
+          <div class="incident-type-card" data-type="impersonation">👤 Impersonation</div>
+          <div class="incident-type-card" data-type="malware">🦠 Malware</div>
+          <div class="incident-type-card" data-type="other">❓ Other</div>
+        </div>
+      </div>
+
+      <!-- Step 2: Platform & Details -->
+      <div class="incident-step-panel">
+        <h3>Platform & Suspect Details</h3>
+        <p style="font-size: 0.875rem; color: var(--text-light); margin-bottom: 1rem;">Provide URLs and details to help
+          identify the suspect.</p>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Platform Affected</label>
+          <input type="text" id="incidentPlatform" placeholder="e.g., Facebook, Gmail, Bank name..." class="form-input"
+            style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border-light); background: var(--bg-card);" />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">My Profile Link / ID
+            (Optional)</label>
+          <input type="text" id="incidentMyId" placeholder="Your profile URL (e.g., facebook.com/username)"
+            class="form-input"
+            style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border-light); background: var(--bg-card);" />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Suspect Profile Link / ID (if
+            known)</label>
+          <input type="text" id="incidentSuspectId" placeholder="Suspect's profile URL or ID" class="form-input"
+            style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border-light); background: var(--bg-card);" />
+        </div>
+
+        <div class="form-group">
+          <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Accused Details (if known)</label>
+          <textarea id="incidentAccusedDetails" rows="2" placeholder="Name, address, phone, or any known details..."
+            class="form-textarea"
+            style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border-light); background: var(--bg-card);"></textarea>
+        </div>
+      </div>
+
+      <!-- Step 3: Financial Loss -->
+      <div class="incident-step-panel">
+        <h3>Did you experience financial loss?</h3>
+        <div class="incident-options">
+          <button id="incidentFinancialYes" class="incident-option-btn">Yes</button>
+          <button id="incidentFinancialNo" class="incident-option-btn selected">No</button>
+        </div>
+      </div>
+
+      <!-- Step 4: Evidence -->
+      <div class="incident-step-panel">
+        <h3>Upload Evidence (Optional)</h3>
+        <input type="file" id="incidentEvidence" multiple accept="image/*,.pdf" />
+        <div id="incidentEvidenceList" class="evidence-file-list"></div>
+      </div>
+
+      <!-- Step 5: Description & Review -->
+      <div class="incident-step-panel">
+        <h3>Describe the incident</h3>
+        <textarea id="incidentDescription" rows="6" placeholder="Provide details about what happened..."
+          class="form-textarea"></textarea>
+        <div id="incidentReportOutput" class="report-output"></div>
+        <div id="incidentSubmissionGuidance" class="submission-guidance" style="display: none;">
+          <h4>How to Submit Your Report to Nepal Police Central Cyber Bureau</h4>
+          <ul>
+            <li><strong>Online:</strong> Submit via official portal: <a href="https://cyberbureau.nepalpolice.gov.np"
+                target="_blank" rel="noopener">cyberbureau.nepalpolice.gov.np</a></li>
+            <li><strong>In person:</strong> Nepal Police, Central Cyber Bureau, Bhotahity, Kathmandu. Bring a printed
+              copy of this report and ID proof.</li>
+            <li><strong>Emergency:</strong> Call <strong>100</strong></li>
+            <li><strong>Download</strong> the report using the button above, then print or upload as required.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="incident-modal-footer">
+        <button id="incidentBackBtn" class="btn btn-outline">Back</button>
+        <button id="incidentNextBtn" class="btn btn-primary">Next</button>
+        <button id="incidentSubmitBtn" class="btn btn-primary" style="display: none;">Generate Report</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/auth-state.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/navbar-scroll.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/emergency.js"></script>
+  <script src="js/incident-reporting.js"></script>
+  <script src="js/report-generator.js"></script>
+</body>
+
+</html>

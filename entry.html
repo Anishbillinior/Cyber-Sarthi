@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Sarthi - Your Digital Safety Companion</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/emergency.css" />
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0ea5a4">
+</head>
+<body>
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <main class="entry-page" id="main-content">
+    <div class="entry-card card-hover">
+      <div class="entry-logo">
+        <img src="images/logo.png" alt="Cyber Sarthi" />
+        <span class="entry-logo-text">Cyber Sarthi</span>
+      </div>
+      <p class="entry-tagline">Your Digital Safety Companion</p>
+      <p class="entry-desc">Stay protected online. Sign in, create an account, or explore without signing up.</p>
+
+      <div class="entry-actions">
+        <a href="signin.html" class="btn btn-primary entry-btn entry-btn-primary">Sign In</a>
+        <a href="signup.html" class="btn btn-outline entry-btn entry-btn-outline">Get Started</a>
+        <button type="button" class="btn btn-ghost entry-btn entry-btn-guest" id="guestBtn">Use without account</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function() {
+      var TOKEN = 'cyber_sarthi_token';
+      var GUEST = 'cyber_sarthi_guest';
+      var USER = 'cyber_sarthi_user';
+      if (localStorage.getItem(TOKEN) && localStorage.getItem(USER)) {
+        window.location.replace('index.html');
+        return;
+      }
+      if (localStorage.getItem(GUEST) === 'true') {
+        window.location.replace('index.html');
+        return;
+      }
+      document.getElementById('guestBtn').addEventListener('click', function() {
+        localStorage.setItem(GUEST, 'true');
+        window.location.replace('index.html');
+      });
+    })();
+  </script>
+  <script src="js/emergency.js"></script>
+  <script src="js/report-generator.js"></script>
+</body>
+</html>

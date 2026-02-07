@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signing you in… - Cyber Sarthi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/emergency.css" />
+  <meta name="theme-color" content="#0ea5a4">
+</head>
+<body>
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <main class="auth-page" id="main-content">
+    <div class="auth-card card-hover" style="text-align:center;">
+      <h1 class="auth-heading">Signing you in…</h1>
+      <p class="auth-subheading">Please wait a moment.</p>
+      <div class="auth-error visible" id="oauthMsg" style="display:block;"></div>
+    </div>
+  </main>
+
+  <script>
+    (function() {
+      const TOKEN_KEY = 'cyber_sarthi_token';
+      const USER_KEY = 'cyber_sarthi_user';
+      const GUEST_KEY = 'cyber_sarthi_guest';
+
+      function fail(msg) {
+        const el = document.getElementById('oauthMsg');
+        if (el) el.textContent = msg;
+        setTimeout(() => window.location.replace('signin.html?oauth=failed'), 1200);
+      }
+
+      try {
+        const hash = window.location.hash ? window.location.hash.slice(1) : '';
+        if (!hash) return fail('OAuth failed. Redirecting…');
+
+        const decoded = decodeURIComponent(hash);
+        const payload = JSON.parse(decoded);
+
+        if (!payload || !payload.token || !payload.user) {
+          return fail('OAuth data missing. Redirecting…');
+        }
+
+        localStorage.setItem(TOKEN_KEY, payload.token);
+        localStorage.setItem(USER_KEY, JSON.stringify(payload.user));
+        localStorage.removeItem(GUEST_KEY);
+
+        const el = document.getElementById('oauthMsg');
+        if (el) el.textContent = 'Signed in successfully. Redirecting…';
+        setTimeout(() => window.location.replace('index.html'), 700);
+      } catch (e) {
+        fail('OAuth failed. Redirecting…');
+      }
+    })();
+  </script>
+  <script src="js/emergency.js"></script>
+  <script src="js/report-generator.js"></script>
+</body>
+</html>
+

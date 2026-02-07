@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scam Library - Cyber Sarthi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <meta name="theme-color" content="#0ea5a4">
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/chatbot.css" />
+  <link rel="stylesheet" href="css/emergency.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" style="text-decoration: none; color: inherit;">
+        <div class="logo-img-wrap">
+          <img src="images/logo.png" alt="Cyber Sarthi Logo" class="logo-img" />
+        </div>
+        <div class="brand-text">
+          <h3>Cyber Sarthi</h3>
+          <p>Your Digital Guide</p>
+        </div>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+        <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+        <a href="features.html" class="nav-link" data-page="features.html">Features</a>
+        <a href="quiz.html" class="nav-link" data-page="quiz.html">Quiz</a>
+        <a href="contacts.html" class="nav-link" data-page="contacts.html">Contact</a>
+        <a href="reviews.html" class="nav-link" data-page="reviews.html">News Feed</a>
+        <a href="dashboard.html" class="nav-link" data-page="dashboard.html">Dashboard</a>
+      </nav>
+
+      <div class="nav-actions" id="navActions">
+        <a href="signin.html" class="btn btn-outline small">Sign In</a>
+        <a href="signup.html" class="btn btn-primary small">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1>Scam Library</h1>
+            <p>Search common scam patterns with Nepal-focused guidance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="reviews-layout">
+          <div class="reviews-list">
+            <div class="section-head">
+              <h2>Search</h2>
+              <p style="margin: 0.5rem 0 0 0; color: var(--text-light);" id="scamStatus">Loading…</p>
+            </div>
+
+            <div class="scan-input-group" style="display:flex; gap: 10px; margin-bottom: 1rem;">
+              <input id="scamSearchInput" class="scan-input" type="text" placeholder="Search: phishing, impersonation, job scam…" style="flex:1;" />
+              <button class="btn btn-primary" id="scamSearchBtn" type="button">Search</button>
+            </div>
+
+            <div id="scamList"></div>
+          </div>
+
+          <div class="submit-review-section">
+            <div class="submit-review-card card-hover">
+              <h2>Learning Center</h2>
+              <p>Use this library to recognize scams early and protect yourself.</p>
+              <a href="dashboard.html" class="btn btn-outline full-width">Back to Dashboard</a>
+            </div>
+            <div class="review-guidelines card-hover">
+              <h4>Quick tips</h4>
+              <ul>
+                <li>Never share OTP or verification codes</li>
+                <li>Verify urgent money requests with a call</li>
+                <li>Prefer HTTPS websites for logins</li>
+                <li>Use SOS Mode if you suspect compromise</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom" style="text-align: center; padding-top: 2rem; margin-top: 2rem; border-top: 1px solid #374151;">
+        <p style="margin: 0; color: #9ca3af;">&copy; 2026 Cyber Sarthi. An educational platform for digital safety awareness.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/auth-state.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/navbar-scroll.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/emergency.js"></script>
+  <script src="js/report-generator.js"></script>
+  <script src="js/scam-library.js"></script>
+</body>
+</html>
+

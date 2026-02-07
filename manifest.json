@@ -1,0 +1,26 @@
+{
+  "name": "Cyber Sarthi - Your Digital Guide",
+  "short_name": "Cyber Sarthi",
+  "description": "An educational cybersecurity awareness platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0ea5a4",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "security"],
+  "screenshots": []
+}
